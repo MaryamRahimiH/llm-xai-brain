@@ -81,10 +81,4 @@ Please cite our work as:
 }
 ```
 
-## 📄 License
-
-This project is licensed under the MIT License.
-
----
-
-For any questions or clarifications, please contact **maryamrahimi [at] university.edu**
+For any questions or clarifications, please contact **maryamrahimiha@gmail.com**
