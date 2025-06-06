@@ -1,7 +1,7 @@
 
 # Explanations of Large Language Models Explain Language Representations in the Brain
 
-![Graphical Abstract](./movie_abstract/graphicalAbstract.png)
+![Graphical Abstract](./movie_abstract/graphicalAbstract.jpg)
 🎬 [Watch Visual Abstract (MP4)](./movie_abstract/graphicalAbstract.mp4)
 
 This repository accompanies the manuscript titled:  
