@@ -1,7 +1,8 @@
 
 # Explanations of Large Language Models Explain Language Representations in the Brain
 
-![Approach Figure](path_to_figure.png)  <!-- Replace with actual image path or URL -->
+![Graphical Abstract](./movie_abstract/graphicalAbstract.png)
+🎬 [Watch Visual Abstract (MP4)](./movie_abstract/graphicalAbstract.mp4)
 
 This repository accompanies the manuscript titled:  
 **“Explanations of Large Language Models Explain Language Representations in the Brain”**  
@@ -25,7 +26,7 @@ This repository contains the code used for:
 1. **Get Narratives fMRI data** from DataLad (only “pieman”, “shapes”, and “slumlord” tasks used).
 2. **Preprocess transcripts** to align words with TRs.
 3. **Extract features** from LLMs (activations, attentions, attributions, conductance) for all tasks using GPT2, Phi2, and LLaMA2.
-4. **Encode brain activity** using Ridge regression and FIR models for each feature space.
+4. **Encode brain activity** using Ridge regression for each feature space.
 5. **Estimate noise ceilings** using Inter-Subject Correlation (ISC).
 6. **Run statistical tests and generate visualizations** for figures and supplementary plots.
 
@@ -33,52 +34,48 @@ This repository contains the code used for:
 
 ### 📁 `data_handling/`
 - `load_narratives_data.ipynb`: Load Narrative dataset from DataLad.
-- `preprocess_transcripts.ipynb`: Preprocess and align story transcripts.
+- `preprocess_transcripts.ipynb`: Preprocess story transcripts.
 
 ### 📁 `feature_extraction/`
-- `extract_attribution_scores.ipynb`: Compute various attribution-based features.
-- `extract_attentions.ipynb`: Generate attention maps for all tasks/models.
-- `extract_activations.ipynb`: Extract hidden states from LLMs.
-- `extract_conductance_scores.ipynb`: Compute conductance scores across GPT2 layers.
+- `extract_attribution_scores.ipynb`: Compute feature spaces based on various attribution methods.
+- `extract_attentions.ipynb`: Compute feature spaces based on attention maps.
+- `extract_activations.ipynb`: Compute feature spaces based on hidden states from LLMs.
+- `extract_conductance_scores.ipynb`: Compute feature spaces based on conductance scores across GPT2 layers.
 
 ### 📁 `regression/`
-- `compute_brain_scores.py`: Computes brain scores from model features using FIR regression.
+- `compute_brain_scores.py`: Computes brain scores from model features using Ridge regression.
 
 ### 📁 `noise_ceiling/`
 - `compute_noise_ceiling_isc.ipynb`: Estimate noise ceiling using ISC analysis.
 
 ### 📁 `visualization/`
 - `visualize_conductance_brain_scores.ipynb`: Figure 4a, 4b, 4c, S5, S7.
-- `visualize_attribution_methods_comparison.ipynb`: Figure 1b, Supplementary S1a.
+- `visualize_attribution_methods_comparison.ipynb`: Figure 2b, S1a.
 - `visualize_model_comparison.ipynb`: Figures 2c, 2d, S1b, S2.
 - `visualize_feature_comparison.ipynb`: Figures 2a, 3a, 3b, S3.
 - `visualize_pos_clusters.ipynb`: Figure 4d — POS-based cluster visualization.
 
 ### 📁 `movie_abstract/`
 - `visual_abstract.mp4`: Optional movie-style abstract.
+- `graphicalAbstract.png`
 
-## 📜 Attribution
+## 💬 Code Acknowledgment
 
 To ensure fair comparison with prior work, we used and adapted parts of the pipeline from:  
 **[Charlotte Caucheteux et al.’s Brain-Score Regression Pipeline](https://github.com/charlottecaucheteux/brainscore)**
 
-This allowed us to use the same preprocessing, activation extraction, and regression framework originally developed for internal LLM representations, and extend it with new feature spaces such as attributions and conductance. Our reuse and adaptation ensure comparability and highlight the distinct contribution of explainable AI methods.
-
-All such reused sections are clearly commented and credited in the scripts.
 
 ## 🧠 Citation
 
 Please cite our work as:
 
 ```bibtex
-@misc{rahimi2025explanations,
+@article{rahimi2025explanations,
   title={Explanations of Large Language Models Explain Language Representations in the Brain},
-  author={Maryam Rahimi and Yadollah Yaghoobzadeh and Mohammad Reza Daliri},
-  year={2025},
-  eprint={2502.14671},
-  archivePrefix={arXiv},
-  primaryClass={cs.CL}
+  author={Rahimi, Maryam and Yaghoobzadeh, Yadollah and Daliri, Mohammad Reza},
+  journal={arXiv preprint arXiv:2502.14671},
+  year={2025}
 }
 ```
 
-For any questions or clarifications, please contact **maryamrahimiha@gmail.com**
+📜 For any questions or clarifications, please contact **maryamrahimiha@gmail.com**
