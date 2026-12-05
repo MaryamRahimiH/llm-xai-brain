@@ -6,7 +6,7 @@
 
 This repository accompanies the manuscript titled:  
 **“Explanations of Large Language Models Explain Language Representations in the Brain”**  
-by **Maryam Rahimi, Yadollah Yaghoobzadeh, Mohammad Reza Daliri**  
+by **Maryam Rahimi, Mohammad Reza Daliri, Yadollah Yaghoobzadeh**  
 Available at: [https://doi.org/10.48550/arXiv.2502.14671](https://doi.org/10.48550/arXiv.2502.14671)
 
 ## 🧠🤖 Abstract
